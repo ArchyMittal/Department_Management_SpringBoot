@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Department Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <div class="header">
+        <div>
+            <h1>Department Management System</h1>
+            <p>CRUD Application using REST APIs</p>
+        </div>
+        <span class="status">Connected</span>
+    </div>
+
+    <div class="grid">
+
+        <!-- ADD DEPARTMENT PANEL -->
+        <div class="panel">
+            <h2>Add New Department</h2>
+
+            <input type="number" id="id" placeholder="Department ID">
+            <input type="text" id="departmentName" placeholder="Department Name">
+            <input type="text" id="location" placeholder="Department Location">
+
+            <button onclick="addDepartment()">Add Department</button>
+        </div>
+
+        <!-- DISPLAY DEPARTMENTS PANEL -->
+        <div class="panel">
+            <div class="panel-head">
+                <h2>Department List</h2>
+                <button class="refresh" onclick="loadDepartments()">↻</button>
+            </div>
+
+            <table>
+                <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Department Name</th>
+                    <th>Location</th>
+                    <th>Action</th>
+                </tr>
+                </thead>
+                <tbody id="tableBody"></tbody>
+            </table>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
